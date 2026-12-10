@@ -9,9 +9,9 @@ the sharpest mechanism is the fight over that high: shorts who faded
 the bounce are trapped under it.
 """
 
-LEVEL = "SOL settles tomorrow at $61.75"
-MECHANISM = ": dip buyers keep defending $60, but the $63.27 supply wall "
-CATALYST = "caps every push before the weekend."
+LEVEL = "SOL drops to $57.60 tomorrow"
+MECHANISM = ": a -26% month means every bounce gets sold, and tomorrow's bounce sellers "
+CATALYST = "are already queued at $62."
 
 LINE = LEVEL + MECHANISM + CATALYST
 
