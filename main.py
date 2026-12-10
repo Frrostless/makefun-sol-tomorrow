@@ -6,12 +6,12 @@ mechanism naming who buys or sells and why, conviction with no hedging,
 and an angle the rest of the field will not have. SOL sits near $60.8
 after a +2% bounce to a $63.27 intraday high inside a -26% month, so
 the sharpest mechanism is the fight over that high: shorts who faded
-the bounce are trapped under it.
+the bounce are trapped under it. Version 1: the short-cover sweep.
 """
 
-LEVEL = "SOL drops to $57.60 tomorrow"
-MECHANISM = ": a -26% month means every bounce gets sold, and tomorrow's bounce sellers "
-CATALYST = "are already queued at $62."
+LEVEL = "SOL closes tomorrow at $63.40"
+MECHANISM = ": the $63.27 intraday high gets swept as shorts who faded today's bounce cover "
+CATALYST = "into thin Friday books."
 
 LINE = LEVEL + MECHANISM + CATALYST
 
