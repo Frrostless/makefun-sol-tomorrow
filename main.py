@@ -9,9 +9,9 @@ the sharpest mechanism is the fight over that high: shorts who faded
 the bounce are trapped under it.
 """
 
-LEVEL = "SOL ends tomorrow at $58.90"
-MECHANISM = ": today's +2% bounce was short covering, and spot sellers defending $63 "
-CATALYST = "reload into the weekend."
+LEVEL = "SOL prints $64.10 tomorrow"
+MECHANISM = ": three straight higher lows since $58.88 force breakout buyers to chase "
+CATALYST = "the first green close above $62."
 
 LINE = LEVEL + MECHANISM + CATALYST
 
