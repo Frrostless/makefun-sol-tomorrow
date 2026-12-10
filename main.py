@@ -6,12 +6,12 @@ mechanism naming who buys or sells and why, conviction with no hedging,
 and an angle the rest of the field will not have. SOL sits near $60.8
 after a +2% bounce to a $63.27 intraday high inside a -26% month, so
 the sharpest mechanism is the fight over that high: shorts who faded
-the bounce are trapped under it. Version 4: the range holds both ends.
+the bounce are trapped under it. Version 5: the monthly downtrend sells bounces.
 """
 
-LEVEL = "SOL settles tomorrow at $61.75"
-MECHANISM = ": dip buyers keep defending $60, but the $63.27 supply wall "
-CATALYST = "caps every push before the weekend."
+LEVEL = "SOL drops to $57.60 tomorrow"
+MECHANISM = ": a -26% month means every bounce gets sold, and tomorrow's bounce sellers "
+CATALYST = "are already queued at $62."
 
 LINE = LEVEL + MECHANISM + CATALYST
 
